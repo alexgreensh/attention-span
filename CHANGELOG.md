@@ -2,6 +2,10 @@
 
 Versioning: single rightmost number bumps (0.2 → 0.3 → 0.4 …).
 
+## 0.13
+
+- **Files get the same care as replies.** Attention-kind has a new "Files you write" section: write a file only when someone will come back to it, open with what it is and what to do with it, one job per file, the conclusion in and the evidence linked, no empty template sections, and never trim a number or a warning to make it shorter. It also reminds Claude to pass these rules on when it hands file-writing to other agents, since they don't load your style. Code-comment guidance moved into the same section.
+
 ## 0.12
 
 - **Lists you can skim by their first two words.** Attention-kind's points now open with the word that sets each one apart (**Blocked:**, **Ship it:**, **Risk:**), share one shape, vary only when the difference matters, and use verbs that say whether it's good news or bad. Rundown's checklist rows follow the same rules. Based on research collected in "Five Principles for Generating Readable AI Text in Bulk" (Shankar et al., Oct 2026).
