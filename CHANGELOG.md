@@ -2,6 +2,10 @@
 
 Versioning: single rightmost number bumps (0.2 → 0.3 → 0.4 …).
 
+## 0.14
+
+- **Listed in the Claude plugin directory.** The `/style` command no longer pre-approves its own settings edits, which the directory accepts only from verified organizations. Picking a style now asks you once before it writes to your settings file. Nothing else changed.
+
 ## 0.13
 
 - **Files get the same care as replies.** Attention-kind has a new "Files you write" section: write a file only when someone will come back to it, open with what it is and what to do with it, one job per file, the conclusion in and the evidence linked, no empty template sections, and never trim a number or a warning to make it shorter. It also reminds Claude to pass these rules on when it hands file-writing to other agents, since they don't load your style. Code-comment guidance moved into the same section.
