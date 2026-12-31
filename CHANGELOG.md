@@ -2,6 +2,11 @@
 
 Versioning: single rightmost number bumps (0.2 → 0.3 → 0.4 …).
 
+## 0.15
+
+- **The styles know who is reading.** Replies, and the notes you read yourself, get the style. A README, docs page, product text or a comment in shared code is written for the people who will read it: complete, in the conventions they expect, not trimmed to one person's attention budget. All three styles say so now.
+- **Attention-kind's opening says it plainly.** Dropped "Read that twice, it matters more than any rule below". The sentences around it already set the stakes, and newer models follow a plain statement closely enough that the emphasis is not needed.
+
 ## 0.14
 
 - **Listed in the Claude plugin directory.** The `/style` command no longer pre-approves its own settings edits, which the directory accepts only from verified organizations. Picking a style now asks you once before it writes to your settings file. Nothing else changed.
